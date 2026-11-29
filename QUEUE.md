@@ -87,7 +87,7 @@ Building products with creators is the same. I'm not after a quick launch that b
 
 Slow is smooth, smooth is fast 🔥
 
-## READY — 09-reel-worth-building (REEL, automatic type)
+## PUBLISHED 2026-11-29 — 09-reel-worth-building (REEL, automatic type)
 Caption:
 Before you spend weeks building a course, ask 3 questions:
 

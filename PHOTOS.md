@@ -11,7 +11,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | assets/fullbleed_hat_mountains.jpg | sun hat selfie outdoors, 1080×1350 | 2026-11-19 (07) · queued 05 |
 | assets/cover_pool_aiming.jpg | lining up a shot at a tournament | queued 08 |
 | assets/cover_pool_dark.jpg | dramatic dark shot over blue table | queued 10 |
-| assets/cover_pool_room.jpg | selfie in pool training room | queued 09 |
+| assets/cover_pool_room.jpg | selfie in pool training room | 2026-11-29 (09) |
 | assets/cover_home_pink_sweater.jpg | at home in pink sweater, smiling | never |
 | assets/cover_car.jpg | car selfie, grey hoodie | never |
 | assets/cover_throwback_turtles.jpg | young Aleš holding baby turtles (throwback) | never |
@@ -30,7 +30,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | faces/ferry.jpg | 2026-11-21 (03) · queued 10 |
 | faces/restaurant.jpg | queued 04 |
 | faces/car.jpg | queued 06 |
-| faces/hat.jpg | queued 09 |
+| faces/hat.jpg | 2026-11-29 (09) |
 | faces/pool_room.jpg | queued 11 |
 | faces/mall.jpg | queued 12 |
 

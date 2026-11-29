@@ -6,3 +6,4 @@
 | 2026-11-19 | posts/07-reel-stop-guessing | value tip (REEL) | 18111007739241804 |
 | 2026-11-21 | posts/03-how-an-audit-works | how he works (carousel) | 17928707355199440 |
 | 2026-11-22 | posts/02-comments-waitlist | value tip (carousel) | 18143348698615567 |
+| 2026-11-29 | posts/09-reel-worth-building | value tip (REEL) | 17888184492527208 |

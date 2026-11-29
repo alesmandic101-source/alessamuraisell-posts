@@ -12,7 +12,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | assets/cover_pool_aiming.jpg | lining up a shot at a tournament | queued 08 |
 | assets/cover_pool_dark.jpg | dramatic dark shot over blue table | queued 10 |
 | assets/cover_pool_room.jpg | selfie in pool training room | 2026-11-29 (09) |
-| assets/cover_home_pink_sweater.jpg | at home in pink sweater, smiling | never |
+| assets/cover_home_pink_sweater.jpg | at home in pink sweater, smiling | queued 13 |
 | assets/cover_car.jpg | car selfie, grey hoodie | never |
 | assets/cover_throwback_turtles.jpg | young Aleš holding baby turtles (throwback) | never |
 | assets/cover_throwback_young_pool.jpg | young Aleš with cue at a tournament (throwback, low-res: use small or as cover only) | never |
@@ -25,7 +25,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 ## Face badges (assets/faces/, 600×600)
 | File | Last used |
 |---|---|
-| faces/chairlift.jpg | 2026-11-18 (01), 2026-11-19 (07) |
+| faces/chairlift.jpg | 2026-11-18 (01), 2026-11-19 (07) · queued 13 |
 | faces/pink_sweater.jpg | 2026-11-22 (02) |
 | faces/ferry.jpg | 2026-11-21 (03) · queued 10 |
 | faces/restaurant.jpg | queued 04 |

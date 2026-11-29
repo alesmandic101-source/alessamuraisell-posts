@@ -130,3 +130,18 @@ You need people asking you the same question, again and again. "How did you lear
 A small audience that trusts you is enough to start.
 
 Want to know what yours is asking? DM me "audit" and I'll check 👀
+
+## READY — 13-reel-build-in-public (REEL, automatic type)
+Caption:
+A launch mistake I see a lot: building in silence.
+
+Months of quiet work, then one big "surprise, it's live!" post. And your followers have no idea why they should care.
+
+Do the opposite. Tell them while you build:
+ask what it should include,
+let them pick the name,
+offer early access to the first people who reply.
+
+People buy what they helped shape. By launch day, they're already waiting for it.
+
+Building something right now? DM me "audit" and tell me about it 👇

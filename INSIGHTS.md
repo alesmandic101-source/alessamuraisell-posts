@@ -21,10 +21,12 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 07-reel-stop-guessing | 18111007739241804 | 2026-11-19 | 13 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 03-how-an-audit-works | 17928707355199440 | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 02-comments-waitlist | 18143348698615567 | 2026-11-22 | 4 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
+| 09-reel-worth-building | 17888184492527208 | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 | – | not judged yet (<48h) |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
 - All 4 posts are now judged, but no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
-- No new posts since 22 Nov: the weekly planner (last run 22 Nov) created no "Instagram post — …" tasks, so the whole week of 23–29 Nov went unposted. Numbers for all 4 posts haven't moved since 23 Nov (checked 28 Nov). Nothing new to learn until posting resumes; planner runs again Sun 29 Nov.
+- Posting resumed 29 Nov (Reel 09). The weekly planner can't create the "Instagram post — …" tasks (it fell back to posting once on 29 Nov), and the daily check was also blocked from creating them, so nothing is scheduled for 30 Nov–6 Dec until Aleš schedules them himself.
+- Numbers for 01, 07, 03, 02 unchanged since 23 Nov (checked 29 Nov); no comments on any post yet.
 - Account is brand new: reach 1–15 per post, no likes or comments yet. Intro carousel (27 views, 3 profile visits, 1 share) and first Reel (22 views) reached the most; the two later carousels reached only 1–4. Too small to read as a format signal yet.
 
 ## Lean the next 1–2 new posts toward

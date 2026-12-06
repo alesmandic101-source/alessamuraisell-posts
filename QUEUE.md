@@ -145,3 +145,18 @@ offer early access to the first people who reply.
 People buy what they helped shape. By launch day, they're already waiting for it.
 
 Building something right now? DM me "audit" and tell me about it 👇
+
+## READY — 14-reel-price-easy-yes (REEL, automatic type)
+Caption:
+"What should I charge for it?" Every creator asks me this before their first launch 😄
+
+Don't price by the hours you spent. Your followers don't care how long it took. They care what it saves them.
+
+Before you pick a price, ask:
+What does it save them? Time, mistakes, money?
+Is it an easy yes for someone who already trusts you?
+Can you raise it later, once people buy?
+
+Start at an easy yes. Raise it when real people buy and tell you it helped.
+
+Not sure what yours is worth? DM me "audit" 🎱

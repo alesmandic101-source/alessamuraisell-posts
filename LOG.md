@@ -7,3 +7,4 @@
 | 2026-11-21 | posts/03-how-an-audit-works | how he works (carousel) | 17928707355199440 |
 | 2026-11-22 | posts/02-comments-waitlist | value tip (carousel) | 18143348698615567 |
 | 2026-11-29 | posts/09-reel-worth-building | value tip (REEL) | 17888184492527208 |
+| 2026-12-06 | posts/10-reel-position-beats-power | value tip (REEL) | 18130079230904993 |

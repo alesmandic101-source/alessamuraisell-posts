@@ -99,7 +99,7 @@ Three yeses? Build it this month.
 
 Not sure about your idea? DM it to me, I'll tell you honestly 🎱
 
-## READY — 10-reel-position-beats-power (REEL, automatic type)
+## PUBLISHED 2026-12-06 — 10-reel-position-beats-power (REEL, automatic type)
 Caption:
 Pool taught me one business rule 🎱
 

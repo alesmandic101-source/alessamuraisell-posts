@@ -160,3 +160,15 @@ Can you raise it later, once people buy?
 Start at an easy yes. Raise it when real people buy and tell you it helped.
 
 Not sure what yours is worth? DM me "audit" 🎱
+
+## READY — 15-reel-you-stay-the-face (how he works, REEL, automatic type)
+Caption:
+Who's the face of the product we build together? You. Always 😄
+
+It's your name on it. It's written in your voice, from the questions your audience already asks you. And your followers buy it from you, because they trust you, not me.
+
+I stay behind the scenes: finding the idea, building it, getting it ready to launch.
+
+Your audience never has to meet me. They just get something useful from someone they already follow.
+
+Want to see what yours could be? DM me "audit" 🎱

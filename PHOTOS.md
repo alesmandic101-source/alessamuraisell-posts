@@ -6,7 +6,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 ## Big photos (covers 1080×860 unless noted)
 | File | What | Last used |
 |---|---|---|
-| assets/hero_restaurant.jpg | white linen shirt, stone wall restaurant | 2026-11-18 (01) · queued 11 |
+| assets/hero_restaurant.jpg | white linen shirt, stone wall restaurant | 2026-11-18 (01), 2026-12-13 (11) |
 | assets/cover_chairlift.jpg | chairlift selfie, big smile | 2026-11-21 (03) · queued 12 |
 | assets/fullbleed_hat_mountains.jpg | sun hat selfie outdoors, 1080×1350 | 2026-11-19 (07) · queued 05 |
 | assets/cover_pool_aiming.jpg | lining up a shot at a tournament | queued 08 |
@@ -31,7 +31,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | faces/restaurant.jpg | queued 04 |
 | faces/car.jpg | queued 06 |
 | faces/hat.jpg | 2026-11-29 (09) · queued 14 |
-| faces/pool_room.jpg | queued 11 |
+| faces/pool_room.jpg | 2026-12-13 (11) |
 | faces/mall.jpg | queued 12 |
 
 Templates still reference ASSET/face_chairlift.jpg; always swap it for the least recently used badge from assets/faces/.

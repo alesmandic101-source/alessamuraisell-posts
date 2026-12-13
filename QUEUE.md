@@ -109,7 +109,7 @@ Same with products. The flashy launch gets attention for a week. The product tha
 
 Slow is smooth, smooth is fast.
 
-## READY — 11-reel-what-you-do (REEL, automatic type)
+## PUBLISHED 2026-12-13 — 11-reel-what-you-do (REEL, automatic type)
 Caption:
 "Sounds like a lot of work." It isn't, for you 😄
 

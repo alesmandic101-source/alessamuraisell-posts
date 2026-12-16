@@ -26,9 +26,9 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 11-reel-what-you-do | 18121616057046233 | 2026-12-13 | 7 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
-- All 7 posts are now judged (15 Dec), but no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
+- All 7 posts are judged; numbers unchanged on 16 Dec and still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
 - Posting continues via the weekly planner's fallback (one post per week: Reel 09 on 29 Nov, Reel 10 on 6 Dec, Reel 11 on 13 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
-- Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–25 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (15 Dec).
+- Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–25 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (16 Dec).
 - Account is brand new: highest reach is 25, no likes, comments or follows from any post yet. Don't read anything into single-digit differences.
 
 ## Lean the next 1–2 new posts toward

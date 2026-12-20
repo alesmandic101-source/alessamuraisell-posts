@@ -23,12 +23,13 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 02-comments-waitlist | 18143348698615567 | 2026-11-22 | 9 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 09-reel-worth-building | 17888184492527208 | 2026-11-29 | 25 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 10-reel-position-beats-power | 18130079230904993 | 2026-12-06 | 24 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
-| 11-reel-what-you-do | 18121616057046233 | 2026-12-13 | 7 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
+| 11-reel-what-you-do | 18121616057046233 | 2026-12-13 | 9 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
+| 12-reel-follower-myth | 18137789134755585 | 2026-12-20 | 0 | 0 | 0 | 0 | 0 | 0 | – | not judged yet (<48 h) |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
-- All 7 posts are judged; numbers unchanged on 19 Dec and still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
-- Posting continues via the weekly planner's fallback (one post per week: Reel 09 on 29 Nov, Reel 10 on 6 Dec, Reel 11 on 13 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
-- Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–25 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (19 Dec).
+- 7 of 8 posts judged (Reel 12 posted 20 Dec, too new). 20 Dec: only change is Reel 11 reach 7→9; still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
+- Posting continues via the weekly planner's fallback (one post per week, Sundays: Reels 09, 10, 11, 12 on 29 Nov–20 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
+- Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–25 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (20 Dec).
 - Account is brand new: highest reach is 25, no likes, comments or follows from any post yet. Don't read anything into single-digit differences.
 
 ## Lean the next 1–2 new posts toward

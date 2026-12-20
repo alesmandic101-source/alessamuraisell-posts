@@ -172,3 +172,18 @@ I stay behind the scenes: finding the idea, building it, getting it ready to lau
 Your audience never has to meet me. They just get something useful from someone they already follow.
 
 Want to see what yours could be? DM me "audit" 🎱
+
+## READY — 16-reel-saves-not-likes (value tip, REEL, automatic type)
+Caption:
+Likes feel nice. Saves tell you something.
+
+A like means "nice post". A save means "I'll need this later". That's someone telling you the problem is real, and they want the answer close by.
+
+Tonight, open your insights and sort your recent posts by saves. Look at the top one:
+What problem did it solve?
+What did people ask under it?
+Could it become a short guide or a template?
+
+Your most-saved post is often the first draft of your first product.
+
+Not sure which one it is? DM me "audit" and I'll take a look 📌

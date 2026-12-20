@@ -121,7 +121,7 @@ My part: finding the right idea, building it, and getting it ready to sell.
 
 Curious what yours could be? DM me "audit".
 
-## READY — 12-reel-follower-myth (REEL, automatic type)
+## PUBLISHED 2026-12-20 — 12-reel-follower-myth (REEL, automatic type)
 Caption:
 You don't need 100k followers to sell something.
 

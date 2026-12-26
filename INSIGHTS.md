@@ -24,10 +24,10 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 09-reel-worth-building | 17888184492527208 | 2026-11-29 | 25 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 10-reel-position-beats-power | 18130079230904993 | 2026-12-06 | 26 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 11-reel-what-you-do | 18121616057046233 | 2026-12-13 | 9 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
-| 12-reel-follower-myth | 18137789134755585 | 2026-12-20 | 11 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
+| 12-reel-follower-myth | 18137789134755585 | 2026-12-20 | 12 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
-- All 8 posts judged (25 Dec check: all numbers unchanged since 24 Dec, no comments). Reel 12 reach 11; Reels 09/10/11 at 25/26/9 (posts before 27 Nov are past Windsor's 28-day window, last numbers kept). Still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
+- All 8 posts judged (26 Dec check: only change is Reel 12 reach 11→12, no comments). Reel 12 reach 12; Reels 09/10/11 at 25/26/9 (posts before 27 Nov are past Windsor's 28-day window, last numbers kept). Still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet (median is 0). Only call a standout once the median of the others is above 0.
 - Posting continues via the weekly planner's fallback (one post per week, Sundays: Reels 09, 10, 11, 12 on 29 Nov–20 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
 - Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–26 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (23 Dec).
 - Account is brand new: highest reach is 26, no likes, comments or follows from any post yet. Don't read anything into single-digit differences.

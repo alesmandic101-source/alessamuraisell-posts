@@ -16,7 +16,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | assets/cover_car.jpg | car selfie, grey hoodie | queued 14 |
 | assets/cover_throwback_turtles.jpg | young Aleš holding baby turtles (throwback) | never |
 | assets/cover_throwback_young_pool.jpg | young Aleš with cue at a tournament (throwback, low-res: use small or as cover only) | never |
-| assets/bg_pool_table.jpg | racked balls + cue, no people, 1080×1350 | never |
+| assets/bg_pool_table.jpg | racked balls + cue, no people, 1080×1350 | queued 17 |
 | assets/with-friends/cocktails.jpg | with a friend, cocktails, 1080×1350 | never |
 | assets/with-friends/night_selfie.jpg | with a friend, evening selfie, 1080×1350 | never |
 | assets/with-friends/pasta_class.jpg | pasta-making class with a friend, funny face, 1080×1350 | never |
@@ -31,7 +31,7 @@ Never children. Photos with friends are approved adults only (Aleš confirmed 20
 | faces/restaurant.jpg | queued 04 |
 | faces/car.jpg | queued 06 |
 | faces/hat.jpg | 2026-11-29 (09) · queued 14 |
-| faces/pool_room.jpg | 2026-12-13 (11) |
+| faces/pool_room.jpg | 2026-12-13 (11) · queued 17 |
 | faces/mall.jpg | 2026-12-20 (12) |
 
 Templates still reference ASSET/face_chairlift.jpg; always swap it for the least recently used badge from assets/faces/.

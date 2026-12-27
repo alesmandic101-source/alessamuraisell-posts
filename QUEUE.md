@@ -187,3 +187,15 @@ Could it become a short guide or a template?
 Your most-saved post is often the first draft of your first product.
 
 Not sure which one it is? DM me "audit" and I'll take a look 📌
+
+## READY — 17-reel-walk-the-table (personal, REEL, automatic type)
+Caption:
+Something pool taught me early: before every shot, walk around the table 🎱
+
+You look at the angles, where the balls sit, where the cue ball needs to end up. Only then do you shoot. Skip that step and even an easy shot goes wrong.
+
+Building a product works the same way. Before I build anything with a creator, I read: the comments under their posts, the questions in their DMs, the posts people save.
+
+Once you've seen the table, the shot gets easy.
+
+Want me to read yours? DM me "audit".

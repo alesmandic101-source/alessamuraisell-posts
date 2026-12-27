@@ -131,7 +131,7 @@ A small audience that trusts you is enough to start.
 
 Want to know what yours is asking? DM me "audit" and I'll check 👀
 
-## READY — 13-reel-build-in-public (REEL, automatic type)
+## PUBLISHED 2026-12-27 — 13-reel-build-in-public (REEL, automatic type)
 Caption:
 A launch mistake I see a lot: building in silence.
 

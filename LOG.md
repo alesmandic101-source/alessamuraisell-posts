@@ -10,3 +10,4 @@
 | 2026-12-06 | posts/10-reel-position-beats-power | value tip (REEL) | 18130079230904993 |
 | 2026-12-13 | posts/11-reel-what-you-do | how he works (REEL) | 18121616057046233 |
 | 2026-12-20 | posts/12-reel-follower-myth | value tip (REEL) | 18137789134755585 |
+| 2026-12-27 | posts/13-reel-build-in-public | value tip (REEL) | 18117343010199868 |

@@ -25,10 +25,10 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 10-reel-position-beats-power | 18130079230904993 | 2026-12-06 | 26 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 11-reel-what-you-do | 18121616057046233 | 2026-12-13 | 10 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 | 12-reel-follower-myth | 18137789134755585 | 2026-12-20 | 12 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
-| 13-reel-build-in-public | 18117343010199868 | 2026-12-27 | 4 | 0 | 0 | 0 | 0 | 0 | – | not judged yet (<48h) |
+| 13-reel-build-in-public | 18117343010199868 | 2026-12-27 | 4 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
-- 8 posts judged; Reel 13 (27 Dec) too new to judge, reach 4 after one day (28 Dec check, no comments). Reel 11 reach 10, Reel 12 at 12; Reels 09/10 at 25/26 (posts before 30 Nov are past Windsor's 28-day window, last numbers kept). Still no standouts: every post except the intro scores 0, so the 1.5×-median rule can't separate anything yet. Only call a standout once the median of the others is above 0.
+- 9 posts judged (29 Dec check); Reel 13 judged at 48h: reach 4, nothing else, lowest Reel so far. Reels 10/11/12 unchanged at 26/10/12; Reel 09 now past Windsor's 28-day window (last numbers kept). No comments on any post. Still no standouts: every post except the intro scores 0, so only call a standout once the median of the others is above 0.
 - Posting continues via the weekly planner's fallback (one post per week, Sundays: Reels 09–13 on 29 Nov–27 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
 - Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–26 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (23 Dec).
 - Account is brand new: highest reach is 26, no likes, comments or follows from any post yet. Don't read anything into single-digit differences.

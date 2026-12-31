@@ -28,7 +28,7 @@ A post is a **standout** when its score is at least 1.5× the median score of th
 | 13-reel-build-in-public | 18117343010199868 | 2026-12-27 | 4 | 0 | 0 | 0 | 0 | 0 | 0.00 | no |
 
 ## Learnings (max 10 bullets, newest first, keep only what still holds)
-- 9 posts judged (30 Dec check: all numbers unchanged since 29 Dec); Reel 13 judged at 48h: reach 4, nothing else, lowest Reel so far. Reels 10/11/12 unchanged at 26/10/12; Reel 09 now past Windsor's 28-day window (last numbers kept). No comments on any post. Still no standouts: every post except the intro scores 0, so only call a standout once the median of the others is above 0.
+- 9 posts judged (31 Dec check: all numbers unchanged since 29 Dec). Reel 13 is the lowest Reel so far (reach 4). Reels 10/11/12 steady at 26/10/12; Reels 07 and 09 and all carousels are past Windsor's 28-day window (last numbers kept). No comments on any post. Still no standouts: every post except the intro scores 0, so only call a standout once the median of the others is above 0.
 - Posting continues via the weekly planner's fallback (one post per week, Sundays: Reels 09–13 on 29 Nov–27 Dec); no "Instagram post — …" tasks get created, so the second weekly post is skipped.
 - Reels keep reaching more people than carousels: Reels 07/09/10 sit at 15–26 reach, carousels 03 and 02 at 6 and 9. Consistent, but numbers are too small to call a format winner, so keep the 1 Reel + 1 carousel weekly mix. Still no likes, saves or comments on any post (23 Dec).
 - Account is brand new: highest reach is 26, no likes, comments or follows from any post yet. Don't read anything into single-digit differences.
